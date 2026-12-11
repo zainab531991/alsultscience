@@ -404,16 +404,7 @@
           "extractedText": "يتناول درس الإنزيمات في الأحياء المفاهيم الجوهرية والقوانين المرتبطة بها. من المهم فهم العلاقة بين المتغيرات وتطبيق المعادلات بدقة في مسائل الصف العاشر."
         }
       ],
-      "exams": [
-        {
-          "id": "biology-10-e1",
-          "title": "نموذج اختبار قصير - الجهاز الهضمي والدوري",
-          "type": "sample",
-          "fileType": "PDF اختبار",
-          "description": "اختبار تدريبي شامل لقياس الفهم في وحدة الجهاز الهضمي والدوري مع نموذج الإجابة.",
-          "extractedText": "أسئلة تدريبية في الأحياء (الصف العاشر) تغطي درس الجهاز الهضمي والدوري وتطبيقاته الحسابية والمفاهيمية."
-        }
-      ],
+      "exams": [],
       "books": [
         {
           "id": "bio-10-drive-1",
@@ -423,24 +414,6 @@
           "url": "https://drive.google.com/file/d/1X-3K_U_dLgTfobnZJabsyaNG6d63wvtW/view?usp=drivesdk",
           "description": "النسخة الرسمية لكتاب الطالب في مادة الأحياء للصف العاشر (المناهج العمانية).",
           "extractedText": "كتاب الطالب أحياء عاشر المناهج العمانية: يتناول النقل في النبات والحيوان والتنفس والاتزان الداخلي."
-        },
-        {
-          "id": "bio-10-drive-2",
-          "title": "Cambridge IGCSE Biology (3rd Edition)",
-          "type": "link",
-          "fileType": "PDF (Google Drive)",
-          "url": "https://drive.google.com/file/d/1F6YOIqRgYZPfsFGgfLn-dGDD3TF_o9Re/view?usp=drivesdk",
-          "description": "المرجع الدولي المعتمد Cambridge IGCSE Biology (الطبعة الثالثة) للصف العاشر.",
-          "extractedText": "Cambridge IGCSE Biology 3rd Edition coursebook covering cells, enzymes, plant and human nutrition, transport, and genetics."
-        },
-        {
-          "id": "bio-10-drive-3",
-          "title": "ملخص أحياء الصف العاشر",
-          "type": "link",
-          "fileType": "PDF (Google Drive)",
-          "url": "https://drive.google.com/file/d/1lU9mKuATseKTiadOnWrMeYDCJtJ9v6RF/view?usp=drivesdk",
-          "description": "ملخص مركز ومرتب لوحدات الأحياء للصف العاشر.",
-          "extractedText": "ملخص أحياء الصف العاشر يغطي المفاهيم الأساسية والرسوم التوضيحية والأسئلة التدريبية."
         }
       ]
     },
