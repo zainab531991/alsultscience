@@ -383,35 +383,7 @@
           "mimeType": "application/pdf"
         }
       ],
-      "books": [
-        {
-          "id": "bio-9-drive-1",
-          "title": "كتاب النشاط - الوحدة الثانية (أحياء تاسع)",
-          "type": "link",
-          "fileType": "PDF (Google Drive)",
-          "url": "https://drive.google.com/file/d/1wz5MFBoL3U1fo4zsoy0P6n-9_AwmJ9rm/view?usp=drivesdk",
-          "description": "كتاب النشاط للوحدة الثانية في مادة الأحياء للصف التاسع من Google Drive.",
-          "extractedText": "كتاب النشاط الوحدة الثانية أحياء الصف التاسع: أنشطة وتطبيقات علمية حول الخلية والتغذية والنقل."
-        },
-        {
-          "id": "bio-9-drive-2",
-          "title": "ملخص أحياء الصف التاسع",
-          "type": "link",
-          "fileType": "PDF (Google Drive)",
-          "url": "https://drive.google.com/file/d/1TFLp5BKFamRhKcgmDl0oNdL8-og8D2Ue/view?usp=drivesdk",
-          "description": "ملخص شامل لدروس مادة الأحياء للصف التاسع.",
-          "extractedText": "ملخص أحياء الصف التاسع يشمل أهم التعاريف والمفاهيم في علم الأحياء والخلية والكائنات الحية."
-        },
-        {
-          "id": "bio-9-drive-3",
-          "title": "أنشطة الأحياء - الصف التاسع",
-          "type": "link",
-          "fileType": "PDF (Google Drive)",
-          "url": "https://drive.google.com/file/d/1FoX2oXWYiLk3V8JuEX3bBl8UMCVl83SM/view?usp=drivesdk",
-          "description": "ملف أنشطة وتدريبات عملية في مادة الأحياء للصف التاسع.",
-          "extractedText": "أنشطة وتدريبات أحياء الصف التاسع لتعزيز الفهم العلمي وتطبيق المهارات المخبرية."
-        }
-      ]
+      "books": []
     },
     "10": {
       "videos": [],
@@ -444,15 +416,6 @@
           "url": "https://drive.google.com/file/d/1X-3K_U_dLgTfobnZJabsyaNG6d63wvtW/view?usp=drivesdk",
           "description": "النسخة الرسمية لكتاب الطالب في مادة الأحياء للصف العاشر (المناهج العمانية).",
           "extractedText": "كتاب الطالب أحياء عاشر المناهج العمانية: يتناول النقل في النبات والحيوان والتنفس والاتزان الداخلي."
-        },
-        {
-          "id": "bio-10-drive-2",
-          "title": "Cambridge IGCSE Biology (3rd Edition)",
-          "type": "link",
-          "fileType": "PDF (Google Drive)",
-          "url": "https://drive.google.com/file/d/1F6YOIqRgYZPfsFGgfLn-dGDD3TF_o9Re/view?usp=drivesdk",
-          "description": "المرجع الدولي المعتمد Cambridge IGCSE Biology (الطبعة الثالثة) للصف العاشر.",
-          "extractedText": "Cambridge IGCSE Biology 3rd Edition coursebook covering cells, enzymes, plant and human nutrition, transport, and genetics."
         },
         {
           "id": "bio-10-drive-3",
