@@ -793,7 +793,14 @@
       }
     }
 
+    let ghPublishQueue = Promise.resolve(false);
+
     async function publishResourcesToGitHub(silentIfUnconfigured = true) {
+      ghPublishQueue = ghPublishQueue.then(() => _doPublishResourcesToGitHub(silentIfUnconfigured)).catch(() => false);
+      return ghPublishQueue;
+    }
+
+    async function _doPublishResourcesToGitHub(silentIfUnconfigured = true) {
       if (!isTeacherAuthorized()) return false;
       const cfg = getGitHubSyncConfig();
       if (!cfg || !cfg.repo || !cfg.token) {
@@ -812,18 +819,25 @@
         'Content-Type': 'application/json'
       };
 
-      try {
-        let sha = undefined;
-        const getRes = await fetch(`${apiUrl}?ref=${encodeURIComponent(branch)}`, { headers });
+      const fetchLatestSha = async () => {
+        const getRes = await fetch(`${apiUrl}?ref=${encodeURIComponent(branch)}&_=${Date.now()}`, {
+          headers,
+          cache: 'no-store'
+        });
         if (getRes.ok) {
           const existing = await getRes.json();
-          sha = existing.sha;
+          return existing.sha;
         }
+        return undefined;
+      };
+
+      const putWithSha = async (sha) => {
         const jsonStr = JSON.stringify(state.resources, null, 2);
         const contentB64 = btoa(unescape(encodeURIComponent(jsonStr)));
-        const putRes = await fetch(apiUrl, {
+        return fetch(apiUrl, {
           method: 'PUT',
           headers,
+          cache: 'no-store',
           body: JSON.stringify({
             message: 'تحديث محتوى بوابة العلوم التفاعلية',
             content: contentB64,
@@ -831,6 +845,15 @@
             ...(sha ? { sha } : {})
           })
         });
+      };
+
+      try {
+        let sha = await fetchLatestSha();
+        let putRes = await putWithSha(sha);
+        if (putRes.status === 409) {
+          sha = await fetchLatestSha();
+          putRes = await putWithSha(sha);
+        }
         if (!putRes.ok) {
           const errData = await putRes.json().catch(() => ({}));
           throw new Error(errData.message || `HTTP ${putRes.status}`);
